@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+auditoria.log
+recetas_generadas/*.pdf
+reportes_generados/*
